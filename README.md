@@ -54,6 +54,7 @@
 | | Object Size | - | - | O |
 | **Vision AI** | Super Resolution | - | - | O |
 | | Object Detection | - | - | O |
+| | Mass Screening | - | - | O |
 
 
 
